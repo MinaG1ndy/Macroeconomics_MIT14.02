@@ -17,3 +17,6 @@ Solutions are handwritten, then graded against MIT's published official solution
 | Pset 7 | ⬜ | | |
 | Pset 8 | ⬜ | | |
 | Quiz 3 | ⬜ | | |
+
+# Topics covered
+IS-LM and short-run fluctuations, labor markets and the medium run, inflation and monetary policy, growth theory, open-economy macro, financial markets and crises.
