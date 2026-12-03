@@ -19,4 +19,4 @@ Solutions are handwritten, then graded against MIT's published official solution
 | Quiz 3 | ⬜ | | |
 
 # Topics covered
-IS-LM and short-run fluctuations, labor markets and the medium run, inflation and monetary policy, growth theory, open-economy macro, financial markets and crises.
+The course is organized around four major themes: the determinants of short-run economic fluctuations; the determinants of long-run growth; the investigation of government policies, including monetary policy, government spending, and exchange rate policy; and the analysis of key economic sectors, such as consumer spending, business investment, and financial markets.
