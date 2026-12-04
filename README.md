@@ -18,6 +18,11 @@ Solutions are handwritten, then graded against MIT's published official solution
 | Pset 8 | ⬜ | | |
 | Quiz 3 | ⬜ | | |
 
+## Lectures and Case studies
+| Lecture | title | Case study | Link |
+| :--- | :--- | :--- | :--- |
+| Lect 1 | ✅ Intro |  | 80% |
+
 # Topics covered
 The course is organized around four major themes: the determinants of short-run economic fluctuations; the determinants of long-run growth; the investigation of government policies, including monetary policy, government spending, and exchange rate policy; and the analysis of key economic sectors, such as consumer spending, business investment, and financial markets.
 
