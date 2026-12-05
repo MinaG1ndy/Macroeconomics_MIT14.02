@@ -21,7 +21,7 @@ Solutions are handwritten, then graded against MIT's published official solution
 ## Lectures and Case studies
 | Lecture | title | Case study | Link |
 | :--- | :--- | :--- | :--- |
-| Lect 1 | ✅ Basic Concepts |  |  |
+| Lect 1 | ✅ Basic Concepts | The German Wholesale Electricity Market (2021–2023) |  |
 | Lect 2 | ✅ The Goods Market |  |  |
 | Lect 2 | ✅ The Financial Market |  |  |
 
